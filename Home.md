@@ -15,5 +15,5 @@ Each migration scripts is executed in a separate database transaction. Thus eac
 - [ ] MySQL / MariaDB
 - [ ] Oracle support (for .NET Framework only)
 
-Please refer to the database documentation for some helpful information on **drivers** and **compatibility**.
+Please refer to the [database documentation](https://github.com/lecaillon/Evolve/wiki/Supported-databases-and-drivers) for some helpful information on **drivers** and **compatibility**.
 
