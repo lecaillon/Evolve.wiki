@@ -8,3 +8,12 @@ Its process is very simple. A migration file is run only once. Once executed, th
 
 Each migration scripts is executed in a separate database transaction. Thus each script will either succeed or fail completely. Evolve will stop on the first error.
 
+## Supported Databases
+- [x] PostgreSQL
+- [x] SQLite
+- [x] SQL Server
+- [ ] MySQL / MariaDB
+- [ ] Oracle support (for .NET Framework only)
+
+Please refer to the database documentation for some helpful information on **drivers** and **compatibility**.
+
