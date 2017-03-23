@@ -1,0 +1,1 @@
+For now the App.config / Web.config is the only file format supported. A separated json configuration file for .NET Core projects will be available soon.
