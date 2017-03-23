@@ -14,7 +14,7 @@ Coming soon...
 | Evolve.Driver | Yes |  |  |
 | Evolve.Locations | Yes | Sql_Scripts | Paths (separated by semicolon) to scan recursively for migrations |
 | Evolve.EraseDisabled | No |  |  |
-| Evolve.Command | Yes | migrate | <ul><li>migrate: migrates the database</li><li>erase: erases the database schema(s) Evolve has created or has found it empty</li><li>repair: corrects checksums of applied migrations, with the ones from migration scripts</li></ul> |
+| Evolve.Command | Yes | migrate | <ul><li>**migrate**: migrates the database</li><li>**erase**: erases the database schema(s) Evolve has created or has found it empty</li><li>**repair**: corrects checksums of applied migrations, with the ones from migration scripts</li></ul> |
 | Evolve.EraseOnValidationError | No |  |  |
 | Evolve.Encoding | Yes | UTF-8 |  |
 | Evolve.SqlMigrationPrefix | Yes | V |  |
