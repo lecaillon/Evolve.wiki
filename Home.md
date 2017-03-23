@@ -23,5 +23,5 @@ Please refer to the [database documentation](https://github.com/lecaillon/Evolve
 - [ ] Evolve CLI tool
 
 ## Configuration
-- [x] [.config](https://github.com/lecaillon/Evolve/wiki/Configuration)
-- [ ] [.json](https://github.com/lecaillon/Evolve/wiki/Configuration)
+- [x] [app.config](https://github.com/lecaillon/Evolve/wiki/Configuration)
+- [ ] [evolve.json](https://github.com/lecaillon/Evolve/wiki/Configuration)
