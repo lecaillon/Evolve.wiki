@@ -16,3 +16,5 @@
 * 2008 and later
 ### Drivers
 * SqlClient
+### Limitations
+* The SQL statement CREATE DATABASE is not supported yet.
