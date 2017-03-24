@@ -2,7 +2,13 @@
 ### Versions
 * 9.0 and later
 ### Drivers
-* Npgsql  
+* Npgsql
+### Limitations
+Some statements are not supported yet.
+* CREATE INDEX CONCURRENTLY
+* CREATE/DROP DATABASE
+* COPY FROM STDIN
+* VACUUM
 
 ## SQLite
 ### Versions
@@ -17,4 +23,5 @@
 ### Drivers
 * SqlClient
 ### Limitations
-* The SQL statement CREATE DATABASE is not supported yet.
+Some statements are not supported yet.
+* CREATE/DROP DATABASE
