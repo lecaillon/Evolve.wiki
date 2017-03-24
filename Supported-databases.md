@@ -4,7 +4,7 @@
 ### Drivers
 * Npgsql
 ### Limitations
-Some statements are not supported yet.
+Instructions that do not support being embedded in a transaction are not yet supported in migration scripts:
 * CREATE INDEX CONCURRENTLY
 * CREATE/DROP DATABASE
 * COPY FROM STDIN
@@ -23,5 +23,4 @@ Some statements are not supported yet.
 ### Drivers
 * SqlClient
 ### Limitations
-Some statements are not supported yet.
 * CREATE/DROP DATABASE
