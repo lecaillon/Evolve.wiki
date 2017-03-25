@@ -16,10 +16,10 @@ Coming soon...
 | Evolve.EraseDisabled | No |  | When true, ensures that Evolve will never erase schemas. **Highly recommended in production.** |
 | Evolve.Command | Yes | migrate | <ul><li>**migrate**: migrates the database</li><li>**erase**: erases the database schema(s) Evolve has created or has found it empty</li><li>**repair**: corrects checksums of applied migrations, with the ones from migration scripts</li></ul> |
 | Evolve.EraseOnValidationError | No |  | When true, if validation phase fails, Evolve will erase the database schemas and will re-execute migration scripts from scratch. **Intended to be used in development only.** |
-| Evolve.Encoding | Yes | UTF-8 |  |
-| Evolve.SqlMigrationPrefix | Yes | V |  |
-| Evolve.SqlMigrationSeparator | Yes | __ |  |
-| Evolve.SqlMigrationSuffix | Yes | .sql |  |
+| Evolve.Encoding | Yes | UTF-8 | The encoding of SQL migration files. |
+| Evolve.SqlMigrationPrefix | Yes | V | Migration file name prefix. |
+| Evolve.SqlMigrationSeparator | Yes | __ | Migration file name separator. |
+| Evolve.SqlMigrationSuffix | Yes | .sql | Migration file name suffix. |
 | Evolve.Schemas | No |  |  |
 | Evolve.MetadaTableSchema | No |  |  |
 | Evolve.MetadaTableName | Yes | changelog |  |
