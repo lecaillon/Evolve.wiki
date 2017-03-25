@@ -21,6 +21,6 @@ Instructions that do not support being embedded in a transaction are not yet sup
 ### Versions
 * 2008 and later
 ### Drivers
-* SqlClient
+* SqlClient (ADO.NET)
 ### Limitations
 * CREATE/DROP DATABASE
