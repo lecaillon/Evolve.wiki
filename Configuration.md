@@ -20,10 +20,10 @@ Coming soon...
 | Evolve.SqlMigrationPrefix | Yes | V | Migration file name prefix. |
 | Evolve.SqlMigrationSeparator | Yes | __ | Migration file name separator. |
 | Evolve.SqlMigrationSuffix | Yes | .sql | Migration file name suffix. |
-| Evolve.Schemas | No |  |  |
-| Evolve.MetadaTableSchema | No |  |  |
-| Evolve.MetadaTableName | Yes | changelog |  |
-| Evolve.PlaceholderPrefix | Yes | ${ |  |
-| Evolve.PlaceholderSuffix | Yes | } |  |
+| Evolve.Schemas | No |  | A semicolon separated list of schema managed by Evolve.  If empty, the default schema for the datasource connection is used. |
+| Evolve.MetadaTableSchema | No |  | The schema containing the metadata table. If empty, the first schema defined in Schemas or the one of the datasource connection. |
+| Evolve.MetadaTableName | Yes | changelog | The metadata table name. |
+| Evolve.PlaceholderPrefix | Yes | ${ | The prefix of the placeholders. |
+| Evolve.PlaceholderSuffix | Yes | } | The suffix of the placeholders. |
 | Evolve.TargetVersion | No |  |  |
 | Evolve.Placeholder. | No |  |  |
