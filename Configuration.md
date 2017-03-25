@@ -13,7 +13,7 @@ Coming soon...
 | Evolve.ConnectionString | Yes |  | The connection string to the database (can also be the name of a key in a connectionStrings section of your config file). Must have the necessary privileges to execute ddl. |
 | Evolve.Driver | Yes |  | One of the following supported drivers: <ul><li>Npgsql</li><li>Microsoft.Data.Sqlite</li><li>System.Data.SQLite</li><li>SqlClient (SQL Server)</li></ul> |
 | Evolve.Locations | Yes | Sql_Scripts | Paths (separated by semicolon) to scan recursively for migrations |
-| Evolve.EraseDisabled | No |  | When true, ensures that Evolve will never erase schemas. Highly recommended in production |
+| Evolve.EraseDisabled | No |  | When true, ensures that Evolve will never erase schemas. Highly recommended in production. |
 | Evolve.Command | Yes | migrate | <ul><li>**migrate**: migrates the database</li><li>**erase**: erases the database schema(s) Evolve has created or has found it empty</li><li>**repair**: corrects checksums of applied migrations, with the ones from migration scripts</li></ul> |
 | Evolve.EraseOnValidationError | No |  |  |
 | Evolve.Encoding | Yes | UTF-8 |  |
