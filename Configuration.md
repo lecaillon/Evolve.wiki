@@ -25,5 +25,5 @@ Coming soon...
 | Evolve.MetadaTableName | Yes | changelog | The metadata table name. |
 | Evolve.PlaceholderPrefix | Yes | ${ | The prefix of the placeholders. |
 | Evolve.PlaceholderSuffix | Yes | } | The suffix of the placeholders. |
-| Evolve.TargetVersion | No |  |  |
-| Evolve.Placeholder. | No |  |  |
+| Evolve.Placeholder. | No |  | Placeholders are strings prefixed by: "Evolve.Placeholder." to replace in sql migrations. |
+| Evolve.TargetVersion | No |  | Target version to reach. If empty it evolves all the way up. |
