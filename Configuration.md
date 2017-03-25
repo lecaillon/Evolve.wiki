@@ -10,7 +10,7 @@ Coming soon...
 
 | Option | Required | Default | Description |
 |-------------------------------|----------|-------------|-------------------------------------------------------------------|
-| Evolve.ConnectionString | Yes |  |  |
+| Evolve.ConnectionString | Yes |  | The connection string to the database (can also be the name of a key in a connectionStrings section of your config file). Must have the necessary privileges to execute ddl. |
 | Evolve.Driver | Yes |  |  |
 | Evolve.Locations | Yes | Sql_Scripts | Paths (separated by semicolon) to scan recursively for migrations |
 | Evolve.EraseDisabled | No |  |  |
