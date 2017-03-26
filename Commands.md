@@ -31,7 +31,7 @@ Placeholders are strings prefixed by: *Evolve.Placeholder.* that will be replace
 <add key="Evolve.Placeholder.database" value="my_db" />
 ```
 ```sql
-SELECT * FROM ${database}.${schema1}.TABLE_1; -- becomes SELECT * FROM my_db.my_schema.TABLE_1;
+SELECT * FROM ${database}.${schema1}.TABLE_1; -- SELECT * FROM my_db.my_schema.TABLE_1;
 ```
 ## Erase
 ```xml
