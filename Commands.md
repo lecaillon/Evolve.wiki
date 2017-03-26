@@ -44,7 +44,7 @@ SELECT * FROM ${database}.${schema1}.TABLE_1; -- SELECT * FROM my_db.my_schema.T
 Erases all the database objects (tables, views...) of the schemas created by Evolve or found empty. Otherwise Evolve will not do anything.
 **This command is intended to be use in development** to start with a new clean database.
 
-In production to prevent any unpleasant surprises set the option Evolve.EraseDisabled = true.
+In production to prevent any unpleasant surprises set the option **Evolve.EraseDisabled = true**.
 
 ## Repair
 ```xml
