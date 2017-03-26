@@ -9,7 +9,7 @@ At startup Evolve will collect all the migration scripts that are in the configu
 
 All files are then sorted by version in ascending order regardless their initial directory. **Each version of a migration must be unique**, if not, the validation phase will fail.
 
-A migration file is run only once. Once executed, the file name, its checksum (among athors) are saved in a metadata table in your database. This table is checked everytime Evolve is run, to see if the migration script has already been executed.
+A migration file is run only once. Once executed, the file name and its checksum are saved in a metadata table in your database. This table is checked everytime Evolve is run, to see if the migration script has already been executed.
 
 **Do not modify the content of a migration after its execution.** The checksum validation that Evolve executes before each migration would fail and you should then use the command repair or erase (in development) to fix it.
 
