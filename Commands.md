@@ -15,6 +15,8 @@ A migration file is run only once. Once executed, the file name, its checksum (a
 
 Each migration scripts is executed in a separate database transaction. Thus each script will either succeed or fail completely. Evolve will stop on the first error.
 
+> Keep your migration files as small as possible. A lot of SQL scripts is not a problem.
+
 ### Migration file structure
 Example: V1.21.1.5__create_table_test.sql
 - **prefix**: configurable, default: **V**
