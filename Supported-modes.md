@@ -18,13 +18,19 @@ This way, if you pass your database connection and your logging strategy, the co
 
 ```c#
 var cnn = new NpgsqlConnection("Server=127.0.0.1;Port=5432;Database=my_database;User Id=postgres;Password=postgres;");
-var evolve = new Evolve(cnn, msg => Console.WriteLine(msg));
+var evolve = new Evolve(cnn, msg => Console.WriteLine(msg))
+{
+    Locations = new List<string> { @"sql\migration", @"sql\dataset" },
+    MustEraseOnValidationError = true,
+    MetadaTableName = "DB_VERSION"
+};
+
 try
 {
-	evolve.Migrate();
+    evolve.Migrate();
 }
 catch
 {
-	...
+    ...
 }
 ```
