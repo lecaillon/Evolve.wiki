@@ -8,7 +8,7 @@ Evolve NuGet installation adds a new MSBuild task to your project (in your .cspr
 </Target>
 ```
 
-This task is automatically executed after a build and starts the Evolve command defined in your configuration file ("migrate" if none).
+This task is automatically executed **after a successful build** and starts the Evolve command defined in your configuration file ("migrate" if none).
 If the command fails, the entire MSBuild process is stopped in error.
 
 ## In-App
