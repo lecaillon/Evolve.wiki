@@ -12,3 +12,19 @@ This task is automatically executed **after a successful build** and starts the 
 If the command fails, the entire MSBuild process is stopped in error.
 
 ## In-App
+
+You can also choose to launch Evolve directly from your code.
+This way, if you pass your database connection and your logging strategy, the configuration file is no longer required.
+
+```c#
+var cnn = new NpgsqlConnection("Server=127.0.0.1;Port=5432;Database=my_database;User Id=postgres;Password=postgres;");
+var evolve = new Evolve(cnn, msg => Console.WriteLine(msg));
+try
+{
+	evolve.Migrate();
+}
+catch
+{
+	...
+}
+```
