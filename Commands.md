@@ -17,6 +17,12 @@ Each migration scripts is executed in a separate database transaction. Thus each
 
 ### Migration file structure
 
+- **prefix**: configurable, default: **V**
+- **version**: numbers separated by _ (one underscore). 1 or 1.0 or 1_0 or 01_1_2_3_4 are valid versions.
+- **separator**: configurable, default: **__** (two underscores)
+- **description**: words separated by underscores
+- **suffix**: configurable, default: **.sql** 
+
 ### Placeholders
 
 
