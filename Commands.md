@@ -16,7 +16,7 @@ A migration file is run only once. Once executed, the file name, its checksum (a
 Each migration scripts is executed in a separate database transaction. Thus each script will either succeed or fail completely. Evolve will stop on the first error.
 
 ### Migration file structure
-
+Example: V1.21.1.5__create_table_test.sql
 - **prefix**: configurable, default: **V**
 - **version**: numbers separated by a dot or one underscore. 1 or 1.0 or 1_0 or 01_1_2_3_4 are valid versions.
 - **separator**: configurable, default: **__** (two underscores)
@@ -25,7 +25,14 @@ Each migration scripts is executed in a separate database transaction. Thus each
 
 ### Placeholders
 
-
+Placeholders are strings prefixed by: *Evolve.Placeholder.* that will be replaced in sql migrations before their execution. They make it possible to get dynamic migrations depending on the environment.
+```xml
+<add key="Evolve.Placeholder.schema1" value="my_schema" />
+<add key="Evolve.Placeholder.database" value="my_db" />
+```
+```sql
+SELECT * FROM ${database}.${schema1}.TABLE_1; -- becomes SELECT * FROM my_db.my_schema.TABLE_1;
+```
 ## Erase
 ```xml
 <add key="Evolve.Command" value="erase" />
