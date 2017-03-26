@@ -5,7 +5,7 @@
 Migrate is the main and default command of Evolve. Its goal: run the SQL scripts needed to keep your database up to date.
 Its process is very simple.
 
-At startup Evolve will collect all the migration scripts that are in the configured directories (_Evolve.Locations_) searching **recursively** for files with a specific [file name structure](https://github.com/lecaillon/Evolve/wiki/Commands#migration-file-structure).
+At startup Evolve will collect all the migration scripts that are in the configured directories (_Evolve.Locations_) searching **recursively** for files with a specific file name structure.
 
 All files are then sorted by version in ascending order regardless their initial directory. **Each version of a migration must be unique**, if not, the validation phase will fail.
 
