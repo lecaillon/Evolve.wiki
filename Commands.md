@@ -25,6 +25,8 @@ Example: V1.21.1.5__create_table_test.sql
 - **description**: words separated by underscores
 - **suffix**: configurable, default: **.sql** 
 
+> The first numbers that make up the version of your migration may be the release version of your application followed by a counter.
+
 ### Placeholders
 
 Placeholders are strings prefixed by: *Evolve.Placeholder.* that will be replaced in sql migrations before their execution. They make it possible to get dynamic migrations depending on the environment.
