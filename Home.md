@@ -18,8 +18,8 @@ Each migration scripts is executed in a separate database transaction. Thus eac
 Please refer to the [database documentation](https://github.com/lecaillon/Evolve/wiki/Supported-databases) for some helpful information on **drivers** and **compatibility**.
 
 ## Supported Modes
-- [x] [MSBuild](https://github.com/lecaillon/Evolve/wiki/MSBuild-task)
-- [x] In-app
+- [x] [MSBuild](https://github.com/lecaillon/Evolve/wiki/Supported-modes#msbuild-task)
+- [x] [In-app](https://github.com/lecaillon/Evolve/wiki/Supported-modes#in-app)
 - [ ] Evolve CLI tool
 
 ## Configuration
