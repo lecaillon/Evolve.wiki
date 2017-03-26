@@ -2,10 +2,10 @@
 Evolve NuGet installation adds a new MSBuild task to your project (in your .csproj). 
 
 ```xml
-  <UsingTask TaskName="Evolve.MsBuild.EvolveBoot" AssemblyFile="$(TargetDir)\Evolve.dll" />
-  <Target Name="SqlMigration" AfterTargets="Build">
-    <EvolveBoot TargetPath="$(TargetPath)" ProjectDir="$(ProjectDir)" />
-  </Target>
+<UsingTask TaskName="Evolve.MsBuild.EvolveBoot" AssemblyFile="$(TargetDir)\Evolve.dll" />
+<Target Name="SqlMigration" AfterTargets="Build">
+  <EvolveBoot TargetPath="$(TargetPath)" ProjectDir="$(ProjectDir)" />
+</Target>
 ```
 
 This task is automatically executed after a build and starts the Evolve command defined in your configuration file ("migrate" if none).
