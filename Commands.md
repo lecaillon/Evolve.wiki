@@ -2,6 +2,23 @@
 ```xml
 <add key="Evolve.Command" value="migrate" />
 ```
+Migrate is the main and default command of Evolve. Its goal: run the SQL scripts needed to keep your database up to date.
+Its process is very simple.
+
+At startup Evolve will collect all the migration scripts that are in the configured directories (_Evolve.Locations_) searching **recursively** for files with this file name structure: *V_1_0_0__This_is_the_place_of_the_migration_description.sql*.
+
+All files are then sorted by version in ascending order regardless their initial directory. **Each version of a migration must be unique**, if not, the validation phase will fail.
+
+A migration file is run only once. Once executed, the file name, its checksum (among athors) are saved in a metadata table in your database. This table is checked everytime Evolve is run, to see if the migration script has already been executed.
+
+**Do not modify the content of a migration after its execution.** The checksum validation that Evolve executes before each migration would fail and you should then use the command repair or erase (in development) to fix it.
+
+Each migration scripts is executed in a separate database transaction. Thus each script will either succeed or fail completely. Evolve will stop on the first error.
+
+### Migration file structure
+
+### Placeholders
+
 
 ## Erase
 ```xml
