@@ -1,7 +1,7 @@
 - [Overview](https://github.com/lecaillon/Evolve/wiki)
 - [Commands](https://github.com/lecaillon/Evolve/wiki/Commands)
     - [Migrate](https://github.com/lecaillon/Evolve/wiki/Commands#migrate)
-        - [Version](https://github.com/lecaillon/Evolve/wiki/Commands#migration-file-name-structure)
+        - [Migration version](https://github.com/lecaillon/Evolve/wiki/Commands#migration-file-name-structure)
         - [Placeholders](https://github.com/lecaillon/Evolve/wiki/Commands#placeholders)
     - [Erase](https://github.com/lecaillon/Evolve/wiki/Commands#erase)
     - [Repair](https://github.com/lecaillon/Evolve/wiki/Commands#repair)
