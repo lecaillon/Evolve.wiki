@@ -11,5 +11,5 @@
     - [SQLite](https://github.com/lecaillon/Evolve/wiki/Supported-databases#sqlite)
     - [SQL Server](https://github.com/lecaillon/Evolve/wiki/Supported-databases#sql-server)
 - [Supported modes](https://github.com/lecaillon/Evolve/wiki/Supported-modes)
-    - [MSBuild task](https://github.com/lecaillon/Evolve/wiki/Supported-modes#msbuild-task)
+    - [MSBuild](https://github.com/lecaillon/Evolve/wiki/Supported-modes#msbuild-task)
     - [In-app](https://github.com/lecaillon/Evolve/wiki/Supported-modes#in-app)
