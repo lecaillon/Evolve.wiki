@@ -9,6 +9,10 @@ To do so, Evolve offers 3 commands:
 - [erase](https://github.com/lecaillon/Evolve/wiki/Commands#erase)
 - [repair](https://github.com/lecaillon/Evolve/wiki/Commands#repair)
 
+## Configuration
+- [x] [app.config / web.config](https://github.com/lecaillon/Evolve/wiki/Configuration)
+- [ ] [evolve.json](https://github.com/lecaillon/Evolve/wiki/Configuration)
+
 ## Supported Databases
 - [x] PostgreSQL
 - [x] SQLite
@@ -22,7 +26,3 @@ Please refer to the [database documentation](https://github.com/lecaillon/Evolve
 - [x] [MSBuild](https://github.com/lecaillon/Evolve/wiki/Supported-modes#msbuild-task)
 - [x] [In-app](https://github.com/lecaillon/Evolve/wiki/Supported-modes#in-app)
 - [ ] Evolve CLI tool
-
-## Configuration
-- [x] [app.config / web.config](https://github.com/lecaillon/Evolve/wiki/Configuration)
-- [ ] [evolve.json](https://github.com/lecaillon/Evolve/wiki/Configuration)
