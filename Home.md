@@ -25,4 +25,4 @@ Please refer to the [database documentation](https://github.com/lecaillon/Evolve
 ## Supported Modes
 - [x] [MSBuild](https://github.com/lecaillon/Evolve/wiki/Supported-modes#msbuild-task)
 - [x] [In-app](https://github.com/lecaillon/Evolve/wiki/Supported-modes#in-app)
-- [ ] Evolve CLI tool
+- [ ] .NET Core CLI tools
