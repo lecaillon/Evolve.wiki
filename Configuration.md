@@ -21,8 +21,8 @@ Coming soon...
 | Evolve.SqlMigrationSeparator | Yes | __ | Migration file name separator. |
 | Evolve.SqlMigrationSuffix | Yes | .sql | Migration file name suffix. |
 | Evolve.Schemas | No |  | A semicolon separated list of schema managed by Evolve.  If empty, the default schema for the datasource connection is used. |
-| Evolve.MetadaTableSchema | No |  | The schema containing the metadata table. If empty, the first schema defined in Schemas or the one of the datasource connection. |
-| Evolve.MetadaTableName | Yes | changelog | The metadata table name. |
+| Evolve.MetadataTableSchema | No |  | The schema containing the metadata table. If empty, the first schema defined in Schemas or the one of the datasource connection. |
+| Evolve.MetadataTableName | Yes | changelog | The metadata table name. |
 | Evolve.PlaceholderPrefix | Yes | ${ | The prefix of the placeholders. |
 | Evolve.PlaceholderSuffix | Yes | } | The suffix of the placeholders. |
 | Evolve.Placeholder. | No |  | Placeholders are strings prefixed by: "Evolve.Placeholder." to replace in sql migrations. |
