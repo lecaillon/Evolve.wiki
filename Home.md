@@ -1,4 +1,4 @@
-Database migration tool for .NET. Inspired by [Flyway](https://flywaydb.org/).
+Database migration tool for .NET and .NET Core. Inspired by [Flyway](https://flywaydb.org/).
 
 ## Overview
 
@@ -11,7 +11,7 @@ To do so, Evolve offers 3 commands:
 
 ## Configuration
 - [x] [app.config / web.config](https://github.com/lecaillon/Evolve/wiki/Configuration)
-- [ ] [evolve.json](https://github.com/lecaillon/Evolve/wiki/Configuration)
+- [x] [evolve.json](https://github.com/lecaillon/Evolve/wiki/Configuration)
 
 ## Supported Databases
 - [x] PostgreSQL
@@ -25,4 +25,4 @@ Please refer to the [database documentation](https://github.com/lecaillon/Evolve
 ## Supported Modes
 - [x] [MSBuild](https://github.com/lecaillon/Evolve/wiki/Supported-modes#msbuild-task)
 - [x] [In-app](https://github.com/lecaillon/Evolve/wiki/Supported-modes#in-app)
-- [ ] .NET Core CLI tools
+- [x] .NET Core CLI tools
