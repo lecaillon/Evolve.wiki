@@ -1,10 +1,10 @@
-For now the .config is the only file format supported. A separated json configuration file for .NET Core projects will be available soon.
+Below is a list of all variables available to configure Evolve.
 
 ## App.config / Web.config
-Below is a list of variables to declare when needed in the \<appSettings\> section of your configuration file.
+The variables must be declared in the \<appSettings\> section of your configuration file.
 
 ## Evolve.json
-Coming soon...
+The evolve.json file must be placed in the project root folder next to the .csproj and copied to the outpup directory at build time.
 
 ## Options
 
