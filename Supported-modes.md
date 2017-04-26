@@ -1,4 +1,4 @@
-## MSBuild task
+## MSBuild task / `dotnet build`
 Evolve NuGet installation adds a new MSBuild task to your project (in your .csproj). 
 
 ```xml
