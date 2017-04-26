@@ -22,7 +22,7 @@ var evolve = new Evolve(cnn, msg => Console.WriteLine(msg))
 {
     Locations = new List<string> { @"sql\migration", @"sql\dataset" },
     MustEraseOnValidationError = true,
-    MetadaTableName = "DB_VERSION"
+    MetadataTableName = "DB_VERSION"
 };
 
 try
