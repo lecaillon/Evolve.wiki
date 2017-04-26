@@ -25,7 +25,7 @@ Please refer to the [database documentation](https://github.com/lecaillon/Evolve
 ## Supported Modes
 - [x] [MSBuild](https://github.com/lecaillon/Evolve/wiki/Supported-modes#msbuild-task)
 - [x] [In-app](https://github.com/lecaillon/Evolve/wiki/Supported-modes#in-app)
-- [x] .NET Core CLI tools (`dotnet build`)
+- [x] [.NET Core CLI tools](https://github.com/lecaillon/Evolve/wiki/Supported-modes#msbuild-task) (`dotnet build`)
 
 ## Supported Frameworks
 - [x] .NET 3.5+
