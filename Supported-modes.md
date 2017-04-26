@@ -1,10 +1,10 @@
 ## MSBuild task / `dotnet build`
-Evolve NuGet installation adds a new MSBuild task to your project (in your .csproj). 
-
+Evolve NuGet installation adds a new **post build MSBuild task** (*Evolve.targets*) to your project.
+- Example for .NET project:
 ```xml
 <UsingTask TaskName="Evolve.MsBuild.EvolveBoot" AssemblyFile="$(TargetDir)\Evolve.dll" />
 <Target Name="SqlMigration" AfterTargets="Build">
-  <EvolveBoot TargetPath="$(TargetPath)" ProjectDir="$(ProjectDir)" />
+  <EvolveBoot TargetPath="$(TargetPath)" ProjectDir="$(ProjectDir)" EvolveNugetPackageBuildDir="$(MSBuildThisFileDirectory)" IsDotNetStandardProject="false" />
 </Target>
 ```
 
