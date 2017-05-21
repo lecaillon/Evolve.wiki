@@ -17,7 +17,7 @@ To do so, Evolve offers 3 commands:
 - [x] PostgreSQL
 - [x] SQLite
 - [x] SQL Server
-- [ ] MySQL / MariaDB
+- [x] MySQL / MariaDB
 - [ ] Oracle support (for .NET Framework only)
 
 Please refer to the [database documentation](https://github.com/lecaillon/Evolve/wiki/Supported-databases) for some helpful information on **drivers** and **compatibility**.
