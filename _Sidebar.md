@@ -7,6 +7,7 @@
     - [Repair](https://github.com/lecaillon/Evolve/wiki/Commands#repair)
 - [Configuration](https://github.com/lecaillon/Evolve/wiki/Configuration)
 - [Supported databases](https://github.com/lecaillon/Evolve/wiki/Supported-databases)
+    - [MySQL-MariaDB](https://github.com/lecaillon/Evolve/wiki/Supported-databases#mysql---mariadb)
     - [PostgreSQL](https://github.com/lecaillon/Evolve/wiki/Supported-databases#postgresql)
     - [SQLite](https://github.com/lecaillon/Evolve/wiki/Supported-databases#sqlite)
     - [SQL Server](https://github.com/lecaillon/Evolve/wiki/Supported-databases#sql-server)
