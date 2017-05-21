@@ -1,3 +1,12 @@
+## MySQL - MariaDB
+### Versions
+* MySQL 5.1 and later
+* MariaDB 10.0 and later
+### Drivers
+* MySql.Data (Oracle)
+### Limitations
+* The DELIMITER keyword is not supported in the sql scripts.
+
 ## PostgreSQL
 ### Versions
 * 9.0 and later
