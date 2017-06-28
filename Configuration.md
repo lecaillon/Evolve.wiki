@@ -27,3 +27,4 @@ The evolve.json file must be placed in the project root folder next to the .cspr
 | Evolve.PlaceholderSuffix | Yes | } | The suffix of the placeholders. |
 | Evolve.Placeholder. | No |  | Placeholders are strings prefixed by: "Evolve.Placeholder." to replace in sql migrations. |
 | Evolve.TargetVersion | No |  | Target version to reach. If empty it evolves all the way up. |
+| Evolve.StartVersion | No | 0 | Version used as starting point for already existing databases. If empty, start version = 0. |
