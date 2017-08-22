@@ -6,6 +6,14 @@ The variables must be declared in the \<appSettings\> section of your configurat
 ## Evolve.json
 The evolve.json file must be placed in the project root folder next to the .csproj and copied to the outpup directory at build time.
 
+### Different configurations for different uses
+Sometimes `Evolve.ConnectionString` or `Evolve.Locations` must be different between all your environments.
+Since version 1.4 you can specify multiple configuration files that will be merged at build-time depending on the selected `build configuration`.
+
+Example with 2 configurations files **Evolve.js** and **Evolve.Staging.js** (assuming you've created a specific `build configuration` called `Staging`), the result will be:
+- In **Debug** configuration mode, only the Evolve.js file is loaded by Evolve.
+- In **Staging** configuration mode, the Evolve.js file will be loaded first and then, will be overridden by the Evolve.Staging.js file.
+
 ## Options
 
 | Option | Required | Default | Description |
