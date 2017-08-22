@@ -11,8 +11,8 @@ Sometimes `Evolve.ConnectionString` or `Evolve.Locations` must be different betw
 Since version 1.4 you can specify multiple configuration files that will be merged at build-time depending on the selected `build configuration`.
 
 Example with 2 configurations files **Evolve.json** and **Evolve.Staging.json** (assuming you've created a specific `build configuration` called `Staging`), the result will be:
-- In **Debug** configuration mode, only the Evolve.js file is loaded by Evolve.
-- In **Staging** configuration mode, the Evolve.js file will be loaded first and then, will be overridden by the Evolve.Staging.js file.
+- In **Debug** configuration mode, only the Evolve.json file is loaded by Evolve.
+- In **Staging** configuration mode, the Evolve.json file will be loaded first and then, will be overridden by the Evolve.Staging.json file.
 
 ## Options
 
