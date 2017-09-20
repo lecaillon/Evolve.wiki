@@ -8,7 +8,7 @@ Evolve NuGet installation adds a new **post build MSBuild task** (*Evolve.target
 </Target>
 ```
 
-This task is automatically executed **after a successful build** and starts the Evolve [command](https://github.com/lecaillon/Evolve/wiki/Commands) defined in your configuration file ("migrate" if none).
+This task is automatically executed **after a successful build** and starts the Evolve [command](https://github.com/lecaillon/Evolve/wiki/Commands) defined in your configuration file.
 If the command fails, the entire MSBuild process is stopped in error.
 
 ## In-App
